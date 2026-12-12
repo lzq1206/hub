@@ -331,7 +331,7 @@
   <script>
     // Keep the site list cache isolated after changing iframe origins. Older
     // desktop browsers may otherwise keep the pre-fix cross-origin URL.
-    const CACHE_STORAGE_KEY = 'hubwhisper_remote_sites_v5';
+    const CACHE_STORAGE_KEY = 'hubwhisper_remote_sites_v6';
 
     // 远程同步源（按优先级依次尝试：支持 sites.json 配置文件 或 直接解析 lzq1206/hub 的 index.html / README.md）
     const HUB_SYNC_SOURCES = [
@@ -369,6 +369,22 @@
         color: '#38bdf8',
         glow: 'rgba(56, 189, 248, 0.45)',
         icon: '🚀'
+      },
+      {
+        id: 'longvideo',
+        name: 'longvideo',
+        url: 'https://longvideo.rainywhisper.com/',
+        color: '#f59e0b',
+        glow: 'rgba(245, 158, 11, 0.45)',
+        icon: '📺'
+      },
+      {
+        id: 'meteor',
+        name: 'MeteorWhisper',
+        url: 'https://lzq1206.github.io/MeteorWhisper/',
+        color: '#a855f7',
+        glow: 'rgba(168, 85, 247, 0.45)',
+        icon: '☄️'
       },
       {
         id: 'film',

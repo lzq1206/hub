@@ -8,6 +8,22 @@
     "preview_url": "screenshots/rocket-rainywhisper-com.png"
   },
   {
+    "name": "longvideo",
+    "url": "https://longvideo.rainywhisper.com/",
+    "description": "B站长视频精选，浏览适合长时间观看的视频。",
+    "updated_at": "2026-12-12T06:09:46Z",
+    "slug": "longvideo-rainywhisper-com",
+    "preview_url": "screenshots/longvideo-rainywhisper-com.png"
+  },
+  {
+    "name": "MeteorWhisper",
+    "url": "https://lzq1206.github.io/MeteorWhisper/",
+    "description": "流星雨可见流量预测与全天鱼眼模拟工具。",
+    "updated_at": "2026-12-12T04:48:11Z",
+    "slug": "lzq1206-github-io-meteorwhisper",
+    "preview_url": "screenshots/lzq1206-github-io-meteorwhisper.png"
+  },
+  {
     "name": "FilmWhisper",
     "url": "https://film.rainywhisper.com/",
     "description": "浏览器中的胶片模拟与照片调色工具，提供 45 种胶片色彩、RGB 曲线和前后对比，支持 RAW 与 16 位 TIFF 处理及高清导出；照片仅在本地处理。",

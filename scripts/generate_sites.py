@@ -21,6 +21,8 @@ EXCLUDED_REPOS = {"family", "hub"}
 # sites that are not listed here are appended using the normal freshness sort.
 CURATED_SITE_ORDER = (
     "notam-whisper",
+    "longvideo",
+    "MeteorWhisper",
     "FilmWhisper",
     "SubwayWhisper",
     "AIWeb",
@@ -42,6 +44,8 @@ CURATED_SITE_ORDER_INDEX = {name.casefold(): index for index, name in enumerate(
 # available when raw.githubusercontent.com is unavailable or filtered.
 PREVIEW_PATH_PREFIX = "screenshots"
 INTRO_OVERRIDES = {
+    "longvideo": "B站长视频精选，浏览适合长时间观看的视频。",
+    "meteorwhisper": "流星雨可见流量预测与全天鱼眼模拟工具。",
     "filmwhisper": "浏览器中的胶片模拟与照片调色工具，提供 45 种胶片色彩、RGB 曲线和前后对比，支持 RAW 与 16 位 TIFF 处理及高清导出；照片仅在本地处理。",
     "aiweb": "AI 小项目灵感库，聚合值得打开的开源工具、界面实验与 Vibe Coding 项目。",
     "retrowhisper": "复古游戏、模拟器与像素工具目录，按复古主题整理值得保存的开源项目。",
