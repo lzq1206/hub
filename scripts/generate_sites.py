@@ -9,6 +9,7 @@ import json
 import os
 import re
 from dataclasses import dataclass
+from pathlib import Path
 from typing import Iterable
 from urllib.parse import quote, urlparse
 from urllib.request import Request, urlopen
@@ -62,6 +63,12 @@ INTRO_OVERRIDES = {
     "milkyseas": "多地点荧光海预测与可视化站点，定时抓取海洋与天气预报，输出中国沿海/近海城市的高概率评分、趋势图和历史快照，帮助判断荧光海观测机会。",
     "subwaywhisper": "通勤路线可达范围分析地图，可按出发点、时段和出行方式查看公交、骑行或驾车的真实路网边界。",
     "cosmoswhisper": "根据观测地点与当前时间实时绘制的交互式星图，整合星座、银河、黄道、天赤道、行星与月相，并展示晨昏和日照状态；同时提供可见天区、活动星盘及 Widgy、Watch 等使用版本。",
+    "noisewhisper": "浏览器端实时主动降噪工具，使用麦克风采集环境噪声并通过外接扬声器生成反相声波，提供 FxLMS 等降噪模式、声学路径校准与本地处理。",
+    "cloudwhisper": "东亚卫星云图与 ECMWF IFS、NOAA GFS 分层云量预报对比工具，展示卫星实况、云层结构以及模式历史检验和未来预报。",
+    "pricewhisper": "微观经济生命周期价格模拟器。",
+    "filmlife": "基于 Fotufilm 引擎的浏览器胶片模拟演示，支持照片与视频胶片效果处理。",
+    "musicwhisper": "手机优先的复古网络音乐播放器，结合 iPod 转盘操作、步频与位置场景推荐音乐并调整 EQ；本地导入音频仅在浏览器中使用。",
+    "starsoft": "星点柔焦工具，提供 Windows/macOS 本机引擎与网页前端，支持 RAW、TIFF、JPG 星点识别和柔焦处理；图像在本机处理。",
 }
 # Some repositories retain a GitHub Pages homepage while their public site has
 # moved to a custom domain. Keep these canonical links stable across refreshes.
@@ -316,7 +323,11 @@ def build_markdown(username: str, sites: Iterable[Site]) -> str:
                     "",
                     _format_site_updated_at(site),
                     "",
-                    f"![{site.name} 预览图]({preview})" if preview else "预览不可用",
+                    (
+                        f"![{site.name} 预览图]({preview})"
+                        if preview and Path(preview).is_file()
+                        else "首页截图待更新" if preview else "预览不可用"
+                    ),
                     "",
                 ]
             )
