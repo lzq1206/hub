@@ -3,7 +3,7 @@
     "name": "notam-whisper",
     "url": "https://rocket.rainywhisper.com/",
     "description": "面向火箭发射观测的 NOTAM / MSI / NavWarnings 聚合器，会自动抓取、过滤并整理航空与航海通告，导出 CSV 和 KML 供地图与 Google Earth 查看，适合快速判断发射窗口附近的通告影响。",
-    "updated_at": "2026-09-16T07:59:46Z",
+    "updated_at": "2026-11-13T10:37:10Z",
     "slug": "rocket-rainywhisper-com",
     "preview_url": "screenshots/rocket-rainywhisper-com.png"
   },
@@ -11,7 +11,7 @@
     "name": "longvideo",
     "url": "https://longvideo.rainywhisper.com/",
     "description": "B站长视频精选，浏览适合长时间观看的视频。",
-    "updated_at": "2026-12-12T06:09:46Z",
+    "updated_at": "2026-12-12T04:27:31Z",
     "slug": "longvideo-rainywhisper-com",
     "preview_url": "screenshots/longvideo-rainywhisper-com.png"
   },
@@ -19,7 +19,7 @@
     "name": "MeteorWhisper",
     "url": "https://lzq1206.github.io/MeteorWhisper/",
     "description": "流星雨可见流量预测与全天鱼眼模拟工具。",
-    "updated_at": "2026-12-12T04:48:11Z",
+    "updated_at": "2026-12-12T03:51:02Z",
     "slug": "lzq1206-github-io-meteorwhisper",
     "preview_url": "screenshots/lzq1206-github-io-meteorwhisper.png"
   },
@@ -27,7 +27,7 @@
     "name": "FilmWhisper",
     "url": "https://film.rainywhisper.com/",
     "description": "浏览器中的胶片模拟与照片调色工具，提供 45 种胶片色彩、RGB 曲线和前后对比，支持 RAW 与 16 位 TIFF 处理及高清导出；照片仅在本地处理。",
-    "updated_at": "2026-10-03T08:34:12Z",
+    "updated_at": "2026-10-04T05:40:00Z",
     "slug": "film-rainywhisper-com",
     "preview_url": "screenshots/film-rainywhisper-com.png"
   },
@@ -35,7 +35,7 @@
     "name": "SubwayWhisper",
     "url": "https://subway.rainywhisper.com/",
     "description": "通勤路线可达范围分析地图，可按出发点、时段和出行方式查看公交、骑行或驾车的真实路网边界。",
-    "updated_at": "2026-09-22T14:16:39Z",
+    "updated_at": "2026-11-13T10:51:51Z",
     "slug": "subway-rainywhisper-com",
     "preview_url": "screenshots/subway-rainywhisper-com.png"
   },
@@ -43,7 +43,7 @@
     "name": "AIWeb",
     "url": "https://aiweb.rainywhisper.com/",
     "description": "AI 小项目灵感库，聚合值得打开的开源工具、界面实验与 Vibe Coding 项目。",
-    "updated_at": "2026-09-16T11:30:56Z",
+    "updated_at": "2026-11-12T08:08:44Z",
     "slug": "aiweb-rainywhisper-com",
     "preview_url": "screenshots/aiweb-rainywhisper-com.png"
   },
@@ -51,7 +51,7 @@
     "name": "CosmosWhisper",
     "url": "https://cosmos.rainywhisper.com/",
     "description": "根据观测地点与当前时间实时绘制的交互式星图，整合星座、银河、黄道、天赤道、行星与月相，并展示晨昏和日照状态；同时提供可见天区、活动星盘及 Widgy、Watch 等使用版本。",
-    "updated_at": "2026-10-17T09:59:03Z",
+    "updated_at": "2026-11-03T05:02:26Z",
     "slug": "cosmos-rainywhisper-com",
     "preview_url": "screenshots/cosmos-rainywhisper-com.png"
   },
@@ -59,7 +59,7 @@
     "name": "OrbitWhisper",
     "url": "https://orbit.rainywhisper.com/",
     "description": "3D 在轨资产可视化与碰撞风险监控终端，围绕轨道卫星位置、动态风险和决策辅助展开，把高精度空间避碰分析做成可交互的网页面板。",
-    "updated_at": "2026-09-16T10:47:59Z",
+    "updated_at": "2026-11-12T07:39:03Z",
     "slug": "orbit-rainywhisper-com",
     "preview_url": "screenshots/orbit-rainywhisper-com.png"
   },
@@ -67,7 +67,7 @@
     "name": "WeatherWhisper",
     "url": "https://climate.rainywhisper.com/",
     "description": "面向中国主要城市的气候可视化站，采用 WeatherSpark 风格展示年内温度、降水、湿度、风、云量和旅游建议，并支持地图选站与月度细节浏览。",
-    "updated_at": "2026-07-17T06:29:54Z",
+    "updated_at": "2026-11-29T09:46:08Z",
     "slug": "climate-rainywhisper-com",
     "preview_url": "screenshots/climate-rainywhisper-com.png"
   },
@@ -75,7 +75,7 @@
     "name": "CulturalWhisper",
     "url": "https://cultural.rainywhisper.com/",
     "description": "全国重点文物保护单位地图页，支持 KML / GeoJSON 导入、搜索、批次与省份筛选、点位详情查看和统计汇总，方便把文保名录快速落到地图上。",
-    "updated_at": "2026-04-03T06:59:17Z",
+    "updated_at": "2026-10-19T07:18:55Z",
     "slug": "cultural-rainywhisper-com",
     "preview_url": "screenshots/cultural-rainywhisper-com.png"
   },
@@ -83,7 +83,7 @@
     "name": "Poetry-Whisper",
     "url": "https://poetry.rainywhisper.com/",
     "description": "古典诗词格律写作助手，围绕格律校验、词牌与意象提示提供交互式创作支持，帮助把灵感整理成更合乎传统韵律的诗词作品。",
-    "updated_at": "2026-07-18T18:29:40Z",
+    "updated_at": "2026-11-26T18:13:06Z",
     "slug": "poetry-rainywhisper-com",
     "preview_url": "screenshots/poetry-rainywhisper-com.png"
   },
@@ -91,7 +91,7 @@
     "name": "RetroWhisper",
     "url": "https://retro.rainywhisper.com/",
     "description": "复古游戏、模拟器与像素工具目录，按复古主题整理值得保存的开源项目。",
-    "updated_at": "2026-09-16T11:36:23Z",
+    "updated_at": "2026-11-12T09:17:55Z",
     "slug": "retro-rainywhisper-com",
     "preview_url": "screenshots/retro-rainywhisper-com.png"
   },
@@ -120,14 +120,6 @@
     "preview_url": "screenshots/mirage-rainywhisper-com.png"
   },
   {
-    "name": "SunsetWhisper",
-    "url": "https://sunset.rainywhisper.com/",
-    "description": "中国主要城市朝霞 / 晚霞预报页，基于分层云量、湿度、气溶胶与太阳路径判断观测机会，每日自动生成静态数据并部署到 GitHub Pages。",
-    "updated_at": "2026-09-15T17:55:48Z",
-    "slug": "sunset-rainywhisper-com",
-    "preview_url": "screenshots/sunset-rainywhisper-com.png"
-  },
-  {
     "name": "webwhisper",
     "url": "https://web.rainywhisper.com/",
     "description": "可匿名发帖的演示站，带有算法调控后台和虚拟内容展示，适合作为 Web 产品演示、信息流实验或互动原型页面。",
@@ -142,5 +134,53 @@
     "updated_at": "2026-04-28T02:24:06Z",
     "slug": "quant-rainywhisper-com",
     "preview_url": "screenshots/quant-rainywhisper-com.png"
+  },
+  {
+    "name": "NoiseWhisper",
+    "url": "https://lzq1206.github.io/NoiseWhisper/",
+    "description": "浏览器端实时主动降噪工具，使用麦克风采集环境噪声并通过外接扬声器生成反相声波，提供 FxLMS 等降噪模式、声学路径校准与本地处理。",
+    "updated_at": "2026-12-16T06:06:12Z",
+    "slug": "lzq1206-github-io-noisewhisper",
+    "preview_url": "screenshots/lzq1206-github-io-noisewhisper.png"
+  },
+  {
+    "name": "CloudWhisper",
+    "url": "https://lzq1206.github.io/CloudWhisper/",
+    "description": "东亚卫星云图与 ECMWF IFS、NOAA GFS 分层云量预报对比工具，展示卫星实况、云层结构以及模式历史检验和未来预报。",
+    "updated_at": "2026-12-12T14:29:28Z",
+    "slug": "lzq1206-github-io-cloudwhisper",
+    "preview_url": "screenshots/lzq1206-github-io-cloudwhisper.png"
+  },
+  {
+    "name": "PriceWhisper",
+    "url": "https://lzq1206.github.io/PriceWhisper/",
+    "description": "微观经济生命周期价格模拟器。",
+    "updated_at": "2026-12-11T03:42:03Z",
+    "slug": "lzq1206-github-io-pricewhisper",
+    "preview_url": "screenshots/lzq1206-github-io-pricewhisper.png"
+  },
+  {
+    "name": "FilmLife",
+    "url": "https://lzq1206.github.io/FilmLife/",
+    "description": "基于 Fotufilm 引擎的浏览器胶片模拟演示，支持照片与视频胶片效果处理。",
+    "updated_at": "2026-11-03T04:01:04Z",
+    "slug": "lzq1206-github-io-filmlife",
+    "preview_url": "screenshots/lzq1206-github-io-filmlife.png"
+  },
+  {
+    "name": "MusicWhisper",
+    "url": "https://lzq1206.github.io/MusicWhisper/",
+    "description": "手机优先的复古网络音乐播放器，结合 iPod 转盘操作、步频与位置场景推荐音乐并调整 EQ；本地导入音频仅在浏览器中使用。",
+    "updated_at": "2026-10-09T09:40:36Z",
+    "slug": "lzq1206-github-io-musicwhisper",
+    "preview_url": "screenshots/lzq1206-github-io-musicwhisper.png"
+  },
+  {
+    "name": "starsoft",
+    "url": "https://lzq1206.github.io/starsoft/",
+    "description": "星点柔焦工具，提供 Windows/macOS 本机引擎与网页前端，支持 RAW、TIFF、JPG 星点识别和柔焦处理；图像在本机处理。",
+    "updated_at": "2026-09-30T06:24:51Z",
+    "slug": "lzq1206-github-io-starsoft",
+    "preview_url": "screenshots/lzq1206-github-io-starsoft.png"
   }
 ]
