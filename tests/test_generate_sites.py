@@ -61,12 +61,22 @@ class GenerateSitesTests(unittest.TestCase):
         payload = json.loads(build_sites_json([site]))[0]
         self.assertEqual(payload["preview_url"], "screenshots/film-rainywhisper-com.png")
 
-    def test_published_filmwhisper_card_is_second(self):
+    def test_published_new_sites_order(self):
         root = Path(__file__).resolve().parents[1]
         sites = json.loads((root / "sites.json").read_text(encoding="utf-8"))
-        self.assertEqual([site["name"] for site in sites[:3]], ["notam-whisper", "FilmWhisper", "SubwayWhisper"])
+        self.assertEqual(
+            [(site["name"], site["url"]) for site in sites[1:5]],
+            [
+                ("StarWhisper", "https://lzq1206.github.io/StarWhisper/"),
+                ("longvideo", "https://lzq1206.github.io/longvideo/"),
+                ("CloudWhisper", "https://lzq1206.github.io/CloudWhisper/"),
+                ("MeteorWhisper", "https://lzq1206.github.io/MeteorWhisper/"),
+            ],
+        )
+        self.assertEqual(sites[0]["name"], "notam-whisper")
         self.assertEqual(sum(site["name"] == "FilmWhisper" for site in sites), 1)
-        film = sites[1]
+        film = sites[5]
+        self.assertEqual(film["name"], "FilmWhisper")
         self.assertEqual(film["url"], "https://film.rainywhisper.com/")
         self.assertEqual((root / film["preview_url"]).read_bytes()[:8], b"\x89PNG\r\n\x1a\n")
 
@@ -90,11 +100,17 @@ class GenerateSitesTests(unittest.TestCase):
         self.assertIn('"preview_url":', payload)
 
     def test_sort_sites_uses_curated_homepage_order(self):
-        names = ["QuantWhisper", "RetroWhisper", "notam-whisper", "AIWeb", "SubwayWhisper", "OrbitWhisper", "FilmWhisper"]
+        names = [
+            "QuantWhisper", "RetroWhisper", "notam-whisper", "AIWeb", "MeteorWhisper",
+            "SubwayWhisper", "OrbitWhisper", "FilmWhisper", "longvideo", "StarWhisper", "CloudWhisper",
+        ]
         sites = [Site(name=name, url=f"https://{name}.example.com", description="", updated_at=None) for name in names]
         self.assertEqual(
             [site.name for site in _sort_sites(sites)],
-            ["notam-whisper", "FilmWhisper", "SubwayWhisper", "AIWeb", "OrbitWhisper", "RetroWhisper", "QuantWhisper"],
+            [
+                "notam-whisper", "StarWhisper", "longvideo", "CloudWhisper", "MeteorWhisper", "FilmWhisper", "SubwayWhisper",
+                "AIWeb", "OrbitWhisper", "RetroWhisper", "QuantWhisper",
+            ],
         )
 
     def test_parse_extra_repos_deduplicates_and_strips(self):

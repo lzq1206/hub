@@ -21,6 +21,10 @@ EXCLUDED_REPOS = {"family", "hub"}
 # sites that are not listed here are appended using the normal freshness sort.
 CURATED_SITE_ORDER = (
     "notam-whisper",
+    "StarWhisper",
+    "longvideo",
+    "CloudWhisper",
+    "MeteorWhisper",
     "FilmWhisper",
     "SubwayWhisper",
     "AIWeb",
@@ -62,6 +66,10 @@ INTRO_OVERRIDES = {
 # Some repositories retain a GitHub Pages homepage while their public site has
 # moved to a custom domain. Keep these canonical links stable across refreshes.
 SITE_URL_OVERRIDES = {
+    "starwhisper": "https://lzq1206.github.io/StarWhisper/",
+    "cloudwhisper": "https://lzq1206.github.io/CloudWhisper/",
+    "longvideo": "https://lzq1206.github.io/longvideo/",
+    "meteorwhisper": "https://lzq1206.github.io/MeteorWhisper/",
     "filmwhisper": "https://film.rainywhisper.com/",
     "aiweb": "https://aiweb.rainywhisper.com/",
     "retrowhisper": "https://retro.rainywhisper.com/",
