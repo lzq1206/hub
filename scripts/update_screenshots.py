@@ -4,22 +4,32 @@
 from __future__ import annotations
 
 import argparse
+import json
 import re
 from pathlib import Path
 
 from playwright.sync_api import TimeoutError as PlaywrightTimeoutError
 from playwright.sync_api import sync_playwright
 
-
 SECTION_PATTERN = re.compile(
-    r"### \[[^\]]+\]\((?P<url>https?://[^)]+)\).*?!\[[^\]]+\]\([^)]*/screenshots/(?P<file>[^)]+)\)",
-    re.S,
+    r"### \[[^\]]+\]\((?P<url>https?://[^)]+)\)",
 )
 
 
 def parse_targets(readme_path: Path) -> list[tuple[str, str]]:
     content = readme_path.read_text(encoding="utf-8")
-    return [(m.group("url"), m.group("file")) for m in SECTION_PATTERN.finditer(content)]
+    sites_path = readme_path.with_name("sites.json")
+    sites = json.loads(sites_path.read_text(encoding="utf-8"))
+    preview_by_url = {
+        site["url"]: Path(site["preview_url"]).name
+        for site in sites
+        if site.get("url") and site.get("preview_url")
+    }
+    return [
+        (match.group("url"), preview_by_url[match.group("url")])
+        for match in SECTION_PATTERN.finditer(content)
+        if match.group("url") in preview_by_url
+    ]
 
 
 def refresh_screenshots(

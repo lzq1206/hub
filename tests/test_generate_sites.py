@@ -68,7 +68,7 @@ class GenerateSitesTests(unittest.TestCase):
             [(site["name"], site["url"]) for site in sites[1:5]],
             [
                 ("StarWhisper", "https://lzq1206.github.io/StarWhisper/"),
-                ("longvideo", "https://lzq1206.github.io/longvideo/"),
+                ("longvideo", "https://longvideo.rainywhisper.com/"),
                 ("CloudWhisper", "https://lzq1206.github.io/CloudWhisper/"),
                 ("MeteorWhisper", "https://lzq1206.github.io/MeteorWhisper/"),
             ],
@@ -92,6 +92,14 @@ class GenerateSitesTests(unittest.TestCase):
         markdown = build_markdown("lzq1206", [Site(name="local", url="ftp://local", description="desc", updated_at=None)])
         self.assertIn("预览不可用", markdown)
         self.assertIn("最近更新时间：未知", markdown)
+
+    def test_build_markdown_marks_missing_homepage_screenshot(self):
+        markdown = build_markdown(
+            "lzq1206",
+            [Site(name="demo", url="https://missing-preview.example/", description="desc", updated_at=None)],
+        )
+        self.assertIn("首页截图待更新", markdown)
+        self.assertNotIn("![demo 预览图]", markdown)
 
     def test_build_sites_json_serializes_sites(self):
         payload = build_sites_json([Site(name="demo", url="https://example.com", description="desc", updated_at=None)])
