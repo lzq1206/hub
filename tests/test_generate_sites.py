@@ -65,17 +65,19 @@ class GenerateSitesTests(unittest.TestCase):
         root = Path(__file__).resolve().parents[1]
         sites = json.loads((root / "sites.json").read_text(encoding="utf-8"))
         self.assertEqual(
-            [(site["name"], site["url"]) for site in sites[1:5]],
+            [(site["name"], site["url"]) for site in sites[1:7]],
             [
                 ("StarWhisper", "https://lzq1206.github.io/StarWhisper/"),
                 ("longvideo", "https://longvideo.rainywhisper.com/"),
+                ("HaloWhisper", "https://lzq1206.github.io/HaloWhisper/"),
+                ("WeatherWhisper", "https://climate.rainywhisper.com/"),
                 ("CloudWhisper", "https://lzq1206.github.io/CloudWhisper/"),
                 ("MeteorWhisper", "https://lzq1206.github.io/MeteorWhisper/"),
             ],
         )
         self.assertEqual(sites[0]["name"], "notam-whisper")
         self.assertEqual(sum(site["name"] == "FilmWhisper" for site in sites), 1)
-        film = sites[5]
+        film = sites[7]
         self.assertEqual(film["name"], "FilmWhisper")
         self.assertEqual(film["url"], "https://film.rainywhisper.com/")
         self.assertEqual((root / film["preview_url"]).read_bytes()[:8], b"\x89PNG\r\n\x1a\n")
@@ -110,13 +112,13 @@ class GenerateSitesTests(unittest.TestCase):
     def test_sort_sites_uses_curated_homepage_order(self):
         names = [
             "QuantWhisper", "RetroWhisper", "notam-whisper", "AIWeb", "MeteorWhisper",
-            "SubwayWhisper", "OrbitWhisper", "FilmWhisper", "longvideo", "StarWhisper", "CloudWhisper",
+            "SubwayWhisper", "OrbitWhisper", "FilmWhisper", "longvideo", "StarWhisper", "CloudWhisper", "HaloWhisper", "WeatherWhisper",
         ]
         sites = [Site(name=name, url=f"https://{name}.example.com", description="", updated_at=None) for name in names]
         self.assertEqual(
             [site.name for site in _sort_sites(sites)],
             [
-                "notam-whisper", "StarWhisper", "longvideo", "CloudWhisper", "MeteorWhisper", "FilmWhisper", "SubwayWhisper",
+                "notam-whisper", "StarWhisper", "longvideo", "HaloWhisper", "WeatherWhisper", "CloudWhisper", "MeteorWhisper", "FilmWhisper", "SubwayWhisper",
                 "AIWeb", "OrbitWhisper", "RetroWhisper", "QuantWhisper",
             ],
         )

@@ -24,6 +24,22 @@
     "preview_url": "screenshots/longvideo-rainywhisper-com.png"
   },
   {
+    "name": "HaloWhisper",
+    "url": "https://lzq1206.github.io/HaloWhisper/",
+    "description": "",
+    "updated_at": null,
+    "slug": "lzq1206-github-io-halowhisper",
+    "preview_url": null
+  },
+  {
+    "name": "WeatherWhisper",
+    "url": "https://climate.rainywhisper.com/",
+    "description": "面向中国主要城市的气候可视化站，采用 WeatherSpark 风格展示年内温度、降水、湿度、风、云量和旅游建议，并支持地图选站与月度细节浏览。",
+    "updated_at": "2026-11-29T09:46:08Z",
+    "slug": "climate-rainywhisper-com",
+    "preview_url": "screenshots/climate-rainywhisper-com.png"
+  },
+  {
     "name": "CloudWhisper",
     "url": "https://lzq1206.github.io/CloudWhisper/",
     "description": "",
@@ -78,14 +94,6 @@
     "updated_at": "2026-11-12T07:39:03Z",
     "slug": "orbit-rainywhisper-com",
     "preview_url": "screenshots/orbit-rainywhisper-com.png"
-  },
-  {
-    "name": "WeatherWhisper",
-    "url": "https://climate.rainywhisper.com/",
-    "description": "面向中国主要城市的气候可视化站，采用 WeatherSpark 风格展示年内温度、降水、湿度、风、云量和旅游建议，并支持地图选站与月度细节浏览。",
-    "updated_at": "2026-11-29T09:46:08Z",
-    "slug": "climate-rainywhisper-com",
-    "preview_url": "screenshots/climate-rainywhisper-com.png"
   },
   {
     "name": "CulturalWhisper",

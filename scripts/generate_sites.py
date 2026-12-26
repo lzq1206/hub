@@ -24,6 +24,8 @@ CURATED_SITE_ORDER = (
     "notam-whisper",
     "StarWhisper",
     "longvideo",
+    "HaloWhisper",
+    "WeatherWhisper",
     "CloudWhisper",
     "MeteorWhisper",
     "FilmWhisper",
@@ -31,7 +33,6 @@ CURATED_SITE_ORDER = (
     "AIWeb",
     "CosmosWhisper",
     "OrbitWhisper",
-    "WeatherWhisper",
     "CulturalWhisper",
     "Poetry-Whisper",
     "RetroWhisper",
@@ -75,6 +76,7 @@ INTRO_OVERRIDES = {
 # Some repositories retain a GitHub Pages homepage while their public site has
 # moved to a custom domain. Keep these canonical links stable across refreshes.
 SITE_URL_OVERRIDES = {
+    "halowhisper": "https://lzq1206.github.io/HaloWhisper/",
     "starwhisper": "https://lzq1206.github.io/StarWhisper/",
     "cloudwhisper": "https://lzq1206.github.io/CloudWhisper/",
     "longvideo": "https://longvideo.rainywhisper.com/",
