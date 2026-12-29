@@ -330,7 +330,7 @@
 
   <script>
     // Refresh the cache once so existing visitors see the new tabs immediately.
-    const CACHE_STORAGE_KEY = 'hubwhisper_remote_sites_v9';
+    const CACHE_STORAGE_KEY = 'hubwhisper_remote_sites_v10';
 
     // 远程同步源（按优先级依次尝试：支持 sites.json 配置文件 或 直接解析 lzq1206/hub 的 index.html / README.md）
     const HUB_SYNC_SOURCES = [
@@ -600,7 +600,7 @@
         if (!normUrl) return;
         const k = urlKey(normUrl);
         // 排除纯源码仓库跳出链接或自身空锚点
-        if (!k || k === 'https://lzq1206.github.io/hub' || k.endsWith('.apk') || k.endsWith('.zip')) return;
+        if (!k || k === 'https://lzq1206.github.io/hub' || k === 'https://lzq1206.github.io/filmlife' || k.endsWith('.apk') || k.endsWith('.zip')) return;
         if (seenUrls.has(k)) return;
         seenUrls.add(k);
 

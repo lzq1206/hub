@@ -168,14 +168,6 @@ EXP-0004 虚拟组合看板，展示每日净值、基准对比、月度收益�
 
 首页截图待更新
 
-### [FilmLife](https://lzq1206.github.io/FilmLife/)
-
-基于 Fotufilm 引擎的浏览器胶片模拟演示，支持照片与视频胶片效果处理。
-
-最近更新时间：2026-11-03 04:01 UTC
-
-首页截图待更新
-
 ### [MusicWhisper](https://lzq1206.github.io/MusicWhisper/)
 
 手机优先的复古网络音乐播放器，结合 iPod 转盘操作、步频与位置场景推荐音乐并调整 EQ；本地导入音频仅在浏览器中使用。

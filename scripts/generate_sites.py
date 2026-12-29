@@ -17,7 +17,7 @@ from urllib.request import Request, urlopen
 
 API_BASE = "https://api.github.com"
 DEFAULT_USERNAME = "lzq1206"
-EXCLUDED_REPOS = {"family", "hub"}
+EXCLUDED_REPOS = {"family", "hub", "filmlife"}
 # Keep the homepage focused on the user's preferred collection order. New
 # sites that are not listed here are appended using the normal freshness sort.
 CURATED_SITE_ORDER = (
@@ -69,7 +69,6 @@ INTRO_OVERRIDES = {
     "noisewhisper": "浏览器端实时主动降噪工具，使用麦克风采集环境噪声并通过外接扬声器生成反相声波，提供 FxLMS 等降噪模式、声学路径校准与本地处理。",
     "cloudwhisper": "东亚卫星云图与 ECMWF IFS、NOAA GFS 分层云量预报对比工具，展示卫星实况、云层结构以及模式历史检验和未来预报。",
     "pricewhisper": "微观经济生命周期价格模拟器。",
-    "filmlife": "基于 Fotufilm 引擎的浏览器胶片模拟演示，支持照片与视频胶片效果处理。",
     "musicwhisper": "手机优先的复古网络音乐播放器，结合 iPod 转盘操作、步频与位置场景推荐音乐并调整 EQ；本地导入音频仅在浏览器中使用。",
     "starsoft": "星点柔焦工具，提供 Windows/macOS 本机引擎与网页前端，支持 RAW、TIFF、JPG 星点识别和柔焦处理；图像在本机处理。",
 }

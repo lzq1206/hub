@@ -16,6 +16,12 @@ from scripts.generate_sites import (
 
 
 class GenerateSitesTests(unittest.TestCase):
+    def test_filmlife_is_excluded_from_site_index(self):
+        self.assertIsNone(_extract_site("lzq1206", {"name": "FilmLife", "has_pages": True}))
+        root = Path(__file__).resolve().parents[1]
+        sites = json.loads((root / "sites.json").read_text(encoding="utf-8"))
+        self.assertNotIn("FilmLife", [site["name"] for site in sites])
+
     def test_extract_site_prefers_homepage(self):
         repo = {"name": "demo", "homepage": "https://example.com", "has_pages": True, "description": "desc"}
         site = _extract_site("lzq1206", repo)
